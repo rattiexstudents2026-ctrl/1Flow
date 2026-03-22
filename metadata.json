@@ -1,0 +1,5 @@
+{
+  "name": "1Flow",
+  "description": "Optimize your life, one flow at a time. Instant productivity with AI coaching and Pou mascot. No account required to start!",
+  "requestFramePermissions": ["notifications"]
+}
