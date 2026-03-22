@@ -6,7 +6,7 @@ A high-performance personal productivity app featuring AI prioritization, smart 
 
 To get started, run the following SQL in your Supabase SQL Editor. 
 
-### Option 1: New Setup (First Time)
+### Option 1: New Setup (First Time) 
 Run this if you don't have a `tasks` table yet:
 
 ```sql
